@@ -13,7 +13,7 @@ Version:	3.0.0
 Release:	1
 Group:		Development/GNOME and GTK+
 License:	LGPL+
-URL:		https://sourceforge.net/projects/goocanvas
+URL:		https://sourceforge.net/projects/goocanvas/
 Source0:	http://ftp.gnome.org/pub/GNOME/sources/%{oname}/%{url_ver}/%{oname}-%{version}.tar.xz
 
 BuildRequires:	autoconf
